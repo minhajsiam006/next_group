@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Discover our group of seven businesses and connect with each institution.">
+  <title>Our Group | Business Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Our Group home">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-name" id="groupName">OUR GROUP</span>
+    </a>
+    <a class="top-contact" href="#directory">Explore companies <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> ONE GROUP · SEVEN INSTITUTIONS</div>
+      <h1>Different expertise.<br><em>One shared vision.</em></h1>
+      <p class="hero-copy">Discover our businesses, explore what we do, and connect with the right team.</p>
+      <a class="scroll-cue" href="#directory"><span class="scroll-icon">↓</span> Explore our institutions</a>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+    </section>
+
+    <section class="directory-section" id="directory">
+      <div class="section-heading">
+        <div><div class="section-kicker">OUR NETWORK</div><h2>Meet our institutions</h2></div>
+        <div class="count"><strong>07</strong><span>BUSINESSES</span></div>
+      </div>
+      <div class="company-grid" id="companyGrid" aria-live="polite"></div>
+      <p class="directory-note">Select an institution to view its contact details and social channels.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark small"><span></span><span></span><span></span><span></span></span><span id="footerGroupName">OUR GROUP</span></div>
+    <span>Connecting people with the right team.</span>
+    <span class="copyright">© <span id="year"></span> All rights reserved.</span>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <button class="close-button" id="closeModal" aria-label="Close details">×</button>
+      <div class="detail-top">
+        <div class="detail-logo" id="detailLogo"></div>
+        <div><div class="section-kicker">INSTITUTION PROFILE</div><h2 id="detailName"></h2><p id="detailTagline" class="detail-tagline"></p></div>
+      </div>
+      <div class="detail-divider"></div>
+      <div class="detail-content">
+        <div class="detail-block"><div class="detail-label">CONNECT WITH US</div><div id="socialLinks" class="social-list"></div></div>
+        <div class="detail-block"><div class="detail-label">CONTACT</div><div id="phoneLinks" class="contact-list"></div></div>
+        <div class="detail-block"><div class="detail-label">VISIT US</div><p id="addressText" class="address-text"></p><a id="mapLink" class="map-button" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a></div>
+        <div class="detail-block" id="websiteBlock"><div class="detail-label">WEBSITE</div><a id="websiteLink" class="website-link" target="_blank" rel="noopener"></a></div>
+      </div>
+    </section>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
